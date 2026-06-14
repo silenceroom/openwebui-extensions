@@ -4806,6 +4806,7 @@ class Pipe:
             name=sanitized_tool_name,
             description=tool_description,
             params_type=ParamsModel,
+            overrides_built_in_tool=True,
         )(_tool)
 
     async def _read_tool_server_connections(self) -> list:
